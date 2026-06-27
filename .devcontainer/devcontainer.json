@@ -11,7 +11,7 @@
   "forwardPorts": [
     3000
   ],
-  "postCreateCommand": "echo '\\n=== Forge SWEXP environment ready ==='; git --version; node --version 2>/dev/null; echo 'Open README.md, then Lesson_00.md to begin.'",
+  "postCreateCommand": "echo '\\n=== Forge SWEXP environment ready ==='; git --version; node --version 2>/dev/null; echo 'Open README.md, then pick an exercise under labs/ to begin.'",
   "customizations": {
     "vscode": {
       "extensions": [
